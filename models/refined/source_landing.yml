@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: landing
+    database: DBT_LEARNING
+    schema: DBT_LANDING
+    tables:
+      - name: PRODUCT
+      - name: PRODUCT_TEXT
+      - name: SALESORDERITEMS
+      - name: SALESORDERS  

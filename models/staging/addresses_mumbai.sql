@@ -1,0 +1,1 @@
+select * from {{ref('address_test')}} where city = 'Mumbai'
